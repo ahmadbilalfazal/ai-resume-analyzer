@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Resume Analyzer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="app-header">
+    <div class="logo">AI Resume Analyzer</div>
+  </header>
+  <main>
+    <div class="card upload-card">
+      <form id="upload-form">
+        <label for="resume" class="file-label">
+          <span class="file-label-text">Upload your PDF resume</span>
+          <input type="file" id="resume" accept="application/pdf" required>
+        </label>
+        <button type="submit">Analyze Resume</button>
+      </form>
+      <div id="loader" class="loader" style="display:none;"></div>
+      <div id="progress-bar" class="progress-bar" style="display:none;"><div class="progress"></div></div>
+      <div style="margin-top:18px;display:flex;gap:10px;">
+        <button id="new-analysis-btn" type="button">New Analysis</button>
+        <button id="clear-history-btn" type="button">Clear History</button>
+      </div>
+    </div>
+    <div id="result-card" class="card result-card" style="display:none;"></div>
+    <div id="history-section" class="card" style="display:none;">
+      <div class="history-title">Analysis History</div>
+      <ul id="history-list"></ul>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

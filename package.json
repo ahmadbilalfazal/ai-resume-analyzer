@@ -1,0 +1,12 @@
+{
+  "name": "ai-resume-analyzer",
+  "version": "1.0.0",
+  "description": "A professional AI-powered resume analyzer. Upload a PDF resume, get an AI-generated score and improvement suggestions. Modern UI, Node.js backend, ready for GitHub portfolio.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
